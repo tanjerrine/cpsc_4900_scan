@@ -1,0 +1,20 @@
+{
+	"authors": [
+		"jerry"
+	],
+	"copyright": "Copyright © 2025, jerry",
+	"targetType": "executable",
+	"dependencies": {
+		"dcompute": {
+			"path": "../jerry/dcompute"
+		}
+	},
+	"subConfigurations": {
+        "dcompute": "library"
+    },
+	"dflags-ldc": ["-mdcompute-targets=cuda-800","-version=LDC_DCompute","-oq"],
+    "sourcePaths": ["src"],
+	"description": "A minimal D application.",
+	"license": "proprietary",
+	"name": "prog"
+}

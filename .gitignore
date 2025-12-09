@@ -1,0 +1,6 @@
+docs.json
+*.cubin
+*.o
+*.obj
+*.a
+profiling/
