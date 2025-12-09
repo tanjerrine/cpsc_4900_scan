@@ -6,7 +6,6 @@
 // Compilation: dmd opencl.d -L-L/lib/x86_64-linux-gnu/ -L-lOpenCL -of=prog
 // D standard includes
 import launch_kernels;
-import scan;
 import std.conv;
 
 int main(string[] args)

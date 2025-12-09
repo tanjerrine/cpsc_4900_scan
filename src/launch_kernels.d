@@ -16,7 +16,6 @@ import std.format;
 import std.random;
 import mykernels;
 import sharedconfig;
-import scan;
 import dcompute.driver.cuda;
 
 void run_serial_scan(int N)(int n_iter) {
